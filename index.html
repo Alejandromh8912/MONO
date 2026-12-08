@@ -3,76 +3,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Sitio Web</title>
+    <meta name="description" content="Portafolio profesional de desarrollo web, análisis de datos y Power BI.">
+    <meta name="theme-color" content="#1f2937">
+    <title>Mi Portafolio | Desarrollo Web y Datos</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
 
-<header>
-    <nav>
-        <h1>MiPortafolio</h1>
-        <ul>
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#sobre-mi">Sobre mí</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
-    </nav>
-</header>
+    <header>
+        <nav aria-label="Navegación principal">
+            <h1>MiPortafolio</h1>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<section id="inicio" class="hero">
-    <h2>Bienvenido a mi sitio web</h2>
-    <p>Desarrollador Web | Analista de Datos | Power BI</p>
-    <button id="btnSaludo">Saludar</button>
-</section>
+    <main id="contenido-principal">
+        <section id="inicio" class="hero">
+            <h2>Bienvenido a mi sitio web</h2>
+            <p>Desarrollador Web | Analista de Datos | Power BI</p>
+            <button id="btnSaludo" type="button">Saludar</button>
+        </section>
 
-<section id="sobre-mi">
-    <h2>Sobre mí</h2>
-    <p>
-        Soy un profesional apasionado por la tecnología,
-        análisis de datos y desarrollo web.
-    </p>
-</section>
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <p>
+                Soy un profesional apasionado por la tecnología,
+                el análisis de datos y el desarrollo web.
+            </p>
+        </section>
 
-<section id="servicios">
-    <h2>Servicios</h2>
+        <section id="servicios">
+            <h2>Servicios</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Desarrollo Web</h3>
+                    <p>Creación de páginas modernas y responsivas.</p>
+                </article>
+                <article class="card">
+                    <h3>Power BI</h3>
+                    <p>Dashboards interactivos para la toma de decisiones.</p>
+                </article>
+                <article class="card">
+                    <h3>Análisis de Datos</h3>
+                    <p>Transformación de datos en información accionable.</p>
+                </article>
+            </div>
+        </section>
 
-    <div class="cards">
-        <div class="card">
-            <h3>Desarrollo Web</h3>
-            <p>Creación de páginas modernas y responsivas.</p>
-        </div>
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form id="contactForm">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required>
 
-        <div class="card">
-            <h3>Power BI</h3>
-            <p>Dashboards interactivos para la toma de decisiones.</p>
-        </div>
+                <label for="email">Correo electrónico</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
 
-        <div class="card">
-            <h3>Análisis de Datos</h3>
-            <p>Transformación de datos en información accionable.</p>
-        </div>
-    </div>
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
 
-</section>
+                <button type="submit">Enviar</button>
+                <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
 
-<section id="contacto">
-    <h2>Contacto</h2>
+    <footer>
+        <p>© 2026 MiPortafolio. Todos los derechos reservados.</p>
+    </footer>
 
-    <form id="contactForm">
-        <input type="text" placeholder="Nombre" required>
-        <input type="email" placeholder="Correo electrónico" required>
-        <textarea placeholder="Mensaje" required></textarea>
-
-        <button type="submit">Enviar</button>
-    </form>
-</section>
-
-<footer>
-    <p>© 2026 MiPortafolio. Todos los derechos reservados.</p>
-</footer>
-
-<script src="script.js"></script>
-
+    <noscript>El contenido principal funciona sin JavaScript; algunas interacciones requieren activarlo.</noscript>
+    <script src="script.js" defer></script>
 </body>
 </html>

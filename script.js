@@ -1,15 +1,27 @@
-document.getElementById('btnSaludo')
-.addEventListener('click', () => {
-    alert('¡Bienvenido a mi sitio web!');
-});
+const btnSaludo = document.getElementById('btnSaludo');
+const contactForm = document.getElementById('contactForm');
 
-document.getElementById('contactForm')
-.addEventListener('submit', function(e){
+if (btnSaludo) {
+    btnSaludo.addEventListener('click', () => {
+        alert('¡Bienvenido a mi sitio web!');
+    });
+}
 
-    e.preventDefault();
+if (contactForm) {
+    const formStatus = document.getElementById('formStatus');
 
-    alert('Mensaje enviado correctamente.');
+    contactForm.addEventListener('submit', (event) => {
+        event.preventEvent();
 
-    this.reset();
+        if (!contactForm.checkValidity()) {
+            contactForm.reportValidity();
+            return;
+        }
 
-});
+        if (formStatus) {
+            formStatus.textContent = 'Formulario validado. Configura un servicio de envío para recibir los mensajes.';
+        }
+
+        contactForm.reset();
+    });
+}
