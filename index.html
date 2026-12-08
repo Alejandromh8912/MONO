@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>MiPortafolio</h1>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <h2>Bienvenido a mi sitio web</h2>
+    <p>Desarrollador Web | Analista de Datos | Power BI</p>
+    <button id="btnSaludo">Saludar</button>
+</section>
+
+<section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>
+        Soy un profesional apasionado por la tecnología,
+        análisis de datos y desarrollo web.
+    </p>
+</section>
+
+<section id="servicios">
+    <h2>Servicios</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Desarrollo Web</h3>
+            <p>Creación de páginas modernas y responsivas.</p>
+        </div>
+
+        <div class="card">
+            <h3>Power BI</h3>
+            <p>Dashboards interactivos para la toma de decisiones.</p>
+        </div>
+
+        <div class="card">
+            <h3>Análisis de Datos</h3>
+            <p>Transformación de datos en información accionable.</p>
+        </div>
+    </div>
+
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <textarea placeholder="Mensaje" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 MiPortafolio. Todos los derechos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
